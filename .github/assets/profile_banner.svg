@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080C14"/>
+      <stop offset="50%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#06090F"/>
+    </linearGradient>
+
+    <!-- Radial Glows -->
+    <radialGradient id="glowViolet" cx="25%" cy="30%" r="50%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowCyan" cx="80%" cy="60%" r="45%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowPink" cx="50%" cy="85%" r="35%">
+      <stop offset="0%" stop-color="#EC4899" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Linear Gradient for Name -->
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="40%" stop-color="#F3F4F6"/>
+      <stop offset="80%" stop-color="#A5B4FC"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+
+    <!-- Subtle Grid Pattern -->
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.03" stroke-width="1"/>
+    </pattern>
+
+    <!-- Soft Drop Shadow Filter -->
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background Base -->
+  <rect width="1200" height="360" fill="url(#bgGrad)" rx="20"/>
+  <rect width="1200" height="360" fill="url(#grid)" rx="20"/>
+
+  <!-- Ambient Glow Spheres -->
+  <circle cx="300" cy="100" r="320" fill="url(#glowViolet)"/>
+  <circle cx="950" cy="220" r="300" fill="url(#glowCyan)"/>
+  <circle cx="600" cy="300" r="220" fill="url(#glowPink)"/>
+
+  <!-- Floating Code Decorative Sparkles -->
+  <g opacity="0.6" stroke="#818CF8" stroke-width="1.5">
+    <circle cx="160" cy="80" r="3" fill="#818CF8"/>
+    <circle cx="1040" cy="90" r="4" fill="#38BDF8"/>
+    <circle cx="1100" cy="260" r="2.5" fill="#EC4899"/>
+    <circle cx="110" cy="270" r="3.5" fill="#34D399"/>
+  </g>
+
+  <!-- Top Status Pill -->
+  <g transform="translate(600, 55)">
+    <rect x="-140" y="-15" width="280" height="30" rx="15" fill="#1E1B4B" stroke="#6366F1" stroke-opacity="0.4" stroke-width="1"/>
+    <circle cx="-115" cy="0" r="4" fill="#10B981"/>
+    <text x="-95" y="4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#E0E7FF" letter-spacing="0.5">AVAILABLE FOR HIGH-IMPACT WORK</text>
+  </g>
+
+  <!-- Main Hero Name -->
+  <text x="600" y="145" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="52" font-weight="800" fill="url(#textGrad)" letter-spacing="3" filter="url(#softGlow)">
+    RAHUL SONI
+  </text>
+
+  <!-- Title / Identity -->
+  <text x="600" y="190" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="500" fill="#CBD5E1" letter-spacing="1.5">
+    Product Engineer · Mobile Craftsman · Creative Technologist
+  </text>
+
+  <!-- Subtitle Vision Statement -->
+  <text x="600" y="225" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="400" fill="#94A3B8" letter-spacing="0.4">
+    Crafting fluid, design-obsessed mobile applications &amp; intelligent, offline-first architectures.
+  </text>
+
+  <!-- Tech Focus Badges -->
+  <g transform="translate(245, 270)">
+    <!-- Pill 1: Mobile & Flutter -->
+    <rect x="0" y="0" width="160" height="36" rx="18" fill="#141C2E" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1.2"/>
+    <text x="80" y="23" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600" fill="#BAE6FD">📱 Flutter &amp; Kotlin</text>
+
+    <!-- Pill 2: Full-Stack & TypeScript -->
+    <rect x="175" y="0" width="175" height="36" rx="18" fill="#141C2E" stroke="#818CF8" stroke-opacity="0.4" stroke-width="1.2"/>
+    <text x="262" y="23" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600" fill="#C7D2FE">⚡ TypeScript &amp; Vue</text>
+
+    <!-- Pill 3: Clinical AI & LLMs -->
+    <rect x="365" y="0" width="170" height="36" rx="18" fill="#141C2E" stroke="#EC4899" stroke-opacity="0.4" stroke-width="1.2"/>
+    <text x="450" y="23" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600" fill="#FBCFE8">🤖 Intelligent Agents</text>
+
+    <!-- Pill 4: Offline-First SQLite -->
+    <rect x="550" y="0" width="160" height="36" rx="18" fill="#141C2E" stroke="#34D399" stroke-opacity="0.4" stroke-width="1.2"/>
+    <text x="630" y="23" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600" fill="#A7F3D0">🔒 Local-First SQLite</text>
+  </g>
+</svg>
