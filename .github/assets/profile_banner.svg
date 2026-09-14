@@ -1,44 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="100%" height="100%">
   <defs>
-    <!-- Background Gradient -->
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#080C14"/>
-      <stop offset="50%" stop-color="#111827"/>
-      <stop offset="100%" stop-color="#06090F"/>
+    <!-- Dark void background -->
+    <linearGradient id="voidBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050508"/>
+      <stop offset="50%" stop-color="#090A10"/>
+      <stop offset="100%" stop-color="#030306"/>
     </linearGradient>
 
-    <!-- Radial Glows -->
-    <radialGradient id="glowViolet" cx="25%" cy="30%" r="50%">
-      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-
-    <radialGradient id="glowCyan" cx="80%" cy="60%" r="45%">
-      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-
-    <radialGradient id="glowPink" cx="50%" cy="85%" r="35%">
-      <stop offset="0%" stop-color="#EC4899" stop-opacity="0.15"/>
-      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-
-    <!-- Linear Gradient for Name -->
-    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+    <!-- Chrome / Platinum Gradient for Headline -->
+    <linearGradient id="chromeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="40%" stop-color="#F3F4F6"/>
-      <stop offset="80%" stop-color="#A5B4FC"/>
-      <stop offset="100%" stop-color="#38BDF8"/>
+      <stop offset="35%" stop-color="#E2E8F0"/>
+      <stop offset="70%" stop-color="#A5B4FC"/>
+      <stop offset="100%" stop-color="#67E8F9"/>
     </linearGradient>
 
-    <!-- Subtle Grid Pattern -->
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.03" stroke-width="1"/>
+    <!-- Accent Iris Gradient -->
+    <linearGradient id="irisGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#818CF8"/>
+      <stop offset="50%" stop-color="#C084FC"/>
+      <stop offset="100%" stop-color="#F472B6"/>
+    </linearGradient>
+
+    <!-- Ambient Glows -->
+    <radialGradient id="glowTopLeft" cx="15%" cy="20%" r="50%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowBottomRight" cx="85%" cy="80%" r="50%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowCenter" cx="50%" cy="50%" r="40%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Subtle Technical Grid -->
+    <pattern id="techGrid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#FFFFFF" stroke-opacity="0.025" stroke-width="1"/>
+      <circle cx="48" cy="48" r="1" fill="#FFFFFF" fill-opacity="0.08"/>
     </pattern>
 
-    <!-- Soft Drop Shadow Filter -->
-    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="8" result="blur"/>
+    <!-- Soft Typographic Glow -->
+    <filter id="softChroma" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
@@ -46,61 +54,81 @@
     </filter>
   </defs>
 
-  <!-- Background Base -->
-  <rect width="1200" height="360" fill="url(#bgGrad)" rx="20"/>
-  <rect width="1200" height="360" fill="url(#grid)" rx="20"/>
+  <!-- Background Layer -->
+  <rect width="1200" height="380" fill="url(#voidBg)" rx="16"/>
+  <rect width="1200" height="380" fill="url(#techGrid)" rx="16"/>
 
-  <!-- Ambient Glow Spheres -->
-  <circle cx="300" cy="100" r="320" fill="url(#glowViolet)"/>
-  <circle cx="950" cy="220" r="300" fill="url(#glowCyan)"/>
-  <circle cx="600" cy="300" r="220" fill="url(#glowPink)"/>
+  <!-- Ambient Light Orbs -->
+  <circle cx="180" cy="80" r="300" fill="url(#glowTopLeft)"/>
+  <circle cx="1020" cy="300" r="320" fill="url(#glowBottomRight)"/>
+  <circle cx="600" cy="190" r="280" fill="url(#glowCenter)"/>
 
-  <!-- Floating Code Decorative Sparkles -->
-  <g opacity="0.6" stroke="#818CF8" stroke-width="1.5">
-    <circle cx="160" cy="80" r="3" fill="#818CF8"/>
-    <circle cx="1040" cy="90" r="4" fill="#38BDF8"/>
-    <circle cx="1100" cy="260" r="2.5" fill="#EC4899"/>
-    <circle cx="110" cy="270" r="3.5" fill="#34D399"/>
+  <!-- Geometric Frame / Crosshairs -->
+  <g stroke="#FFFFFF" stroke-opacity="0.15" stroke-width="1">
+    <!-- Corner brackets -->
+    <path d="M 40 55 L 40 40 L 55 40" fill="none"/>
+    <path d="M 1160 55 L 1160 40 L 1145 40" fill="none"/>
+    <path d="M 40 325 L 40 340 L 55 340" fill="none"/>
+    <path d="M 1160 325 L 1160 340 L 1145 340" fill="none"/>
+
+    <!-- Subtle Crosshairs -->
+    <line x1="75" y1="40" x2="85" y2="40"/>
+    <line x1="80" y1="35" x2="80" y2="45"/>
+    <line x1="1120" y1="340" x2="1130" y2="340"/>
+    <line x1="1125" y1="335" x2="1125" y2="345"/>
   </g>
 
-  <!-- Top Status Pill -->
-  <g transform="translate(600, 55)">
-    <rect x="-140" y="-15" width="280" height="30" rx="15" fill="#1E1B4B" stroke="#6366F1" stroke-opacity="0.4" stroke-width="1"/>
-    <circle cx="-115" cy="0" r="4" fill="#10B981"/>
-    <text x="-95" y="4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#E0E7FF" letter-spacing="0.5">AVAILABLE FOR HIGH-IMPACT WORK</text>
+  <!-- Top Metadata Bar -->
+  <g font-family="'JetBrains Mono', 'Fira Code', 'Courier New', monospace" font-size="11" letter-spacing="2">
+    <text x="60" y="70" fill="#64748B">// RAHUL SONI</text>
+    <text x="600" y="70" text-anchor="middle" fill="#475569">DIGITAL EXPERIENCE DESIGN &amp; CODE</text>
+    <g transform="translate(1080, 66)">
+      <circle cx="-8" cy="-3" r="3.5" fill="#10B981"/>
+      <text x="5" y="0" fill="#94A3B8" font-size="10">BUILDING</text>
+    </g>
   </g>
 
-  <!-- Main Hero Name -->
-  <text x="600" y="145" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="52" font-weight="800" fill="url(#textGrad)" letter-spacing="3" filter="url(#softGlow)">
-    RAHUL SONI
-  </text>
+  <!-- Fine Horizontal Rule -->
+  <line x1="60" y1="88" x2="1140" y2="88" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
 
-  <!-- Title / Identity -->
-  <text x="600" y="190" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="500" fill="#CBD5E1" letter-spacing="1.5">
-    Product Engineer · Mobile Craftsman · Creative Technologist
-  </text>
+  <!-- Main Hero Graphic Statement -->
+  <g transform="translate(60, 160)">
+    <!-- Small Category Kicker -->
+    <text x="0" y="0" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600" fill="url(#irisGrad)" letter-spacing="3">
+      [ VISUAL-FIRST DIGITAL EXPERIENCES ]
+    </text>
 
-  <!-- Subtitle Vision Statement -->
-  <text x="600" y="225" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="400" fill="#94A3B8" letter-spacing="0.4">
-    Crafting fluid, design-obsessed mobile applications &amp; intelligent, offline-first architectures.
-  </text>
+    <!-- Massive Bold Statement -->
+    <text x="0" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="52" font-weight="900" fill="url(#chromeGrad)" letter-spacing="-1.5">
+      OBSESSED WITH THE FEEL.
+    </text>
 
-  <!-- Tech Focus Badges -->
-  <g transform="translate(245, 270)">
-    <!-- Pill 1: Mobile & Flutter -->
-    <rect x="0" y="0" width="160" height="36" rx="18" fill="#141C2E" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1.2"/>
-    <text x="80" y="23" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600" fill="#BAE6FD">📱 Flutter &amp; Kotlin</text>
+    <!-- Subtitle Manifesto -->
+    <text x="0" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="400" fill="#94A3B8" letter-spacing="0.2">
+      Making software that feels tactile, looks striking, and refuses to be boring.
+    </text>
+  </g>
 
-    <!-- Pill 2: Full-Stack & TypeScript -->
-    <rect x="175" y="0" width="175" height="36" rx="18" fill="#141C2E" stroke="#818CF8" stroke-opacity="0.4" stroke-width="1.2"/>
-    <text x="262" y="23" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600" fill="#C7D2FE">⚡ TypeScript &amp; Vue</text>
+  <!-- Decorative Vertical Accent Line on the Right -->
+  <g transform="translate(1000, 125)">
+    <!-- Sleek visual badge / stamp -->
+    <rect x="0" y="0" width="140" height="135" rx="12" fill="#0A0D16" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
+    <text x="70" y="32" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#6366F1" letter-spacing="2">SANCTUARY</text>
+    <text x="70" y="65" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="28" font-weight="800" fill="#FFFFFF">01</text>
+    <text x="70" y="88" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="11" font-weight="600" fill="#CBD5E1">LUNA APP</text>
+    <text x="70" y="108" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="9" fill="#64748B">5-PHASE LIVING UI</text>
+  </g>
 
-    <!-- Pill 3: Clinical AI & LLMs -->
-    <rect x="365" y="0" width="170" height="36" rx="18" fill="#141C2E" stroke="#EC4899" stroke-opacity="0.4" stroke-width="1.2"/>
-    <text x="450" y="23" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600" fill="#FBCFE8">🤖 Intelligent Agents</text>
+  <!-- Bottom Technical Strip -->
+  <line x1="60" y1="305" x2="1140" y2="305" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
 
-    <!-- Pill 4: Offline-First SQLite -->
-    <rect x="550" y="0" width="160" height="36" rx="18" fill="#141C2E" stroke="#34D399" stroke-opacity="0.4" stroke-width="1.2"/>
-    <text x="630" y="23" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600" fill="#A7F3D0">🔒 Local-First SQLite</text>
+  <g transform="translate(60, 335)" font-family="'JetBrains Mono', monospace" font-size="11" fill="#64748B" letter-spacing="1.5">
+    <text x="0" y="0">MOTION PHYSICS</text>
+    <circle cx="160" cy="-4" r="2" fill="#38BDF8"/>
+    <text x="180" y="0">ATMOSPHERIC INTERFACES</text>
+    <circle cx="430" cy="-4" r="2" fill="#A855F7"/>
+    <text x="450" y="0">ZERO BORING TEMPLATES</text>
+    
+    <text x="1080" y="0" text-anchor="end" fill="#94A3B8">2026 ARCHIVE</text>
   </g>
 </svg>
