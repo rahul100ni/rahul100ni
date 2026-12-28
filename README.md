@@ -1,73 +1,27 @@
-<p align="center">
-  <img src=".github/assets/profile_banner.svg" alt="Rahul Soni" width="100%" />
-</p>
+<img src=".github/assets/instruments.svg" width="100%" alt="Rahul Soni. A crescent, a contactless tag and a timer." />
 
-<h1 align="center">RAHUL SONI</h1>
+I’m **Rahul Soni**. I build Android apps and web tools for tracking a cycle, protecting time to focus and getting through a course.
 
-<p align="center">
-  <b>Building digital experiences with obsessive visual taste, fluid motion, and zero tolerance for boring design.</b>
-</p>
+I like the parts of a product you notice on the second visit. Did it keep your place? Can you correct yesterday’s entry without losing what you added today?
 
-<p align="center">
-  <a href="mailto:khaufnaak.kalakaar@gmail.com">khaufnaak.kalakaar@gmail.com</a> &nbsp;•&nbsp; <a href="https://github.com/rahul100ni">@rahul100ni</a> &nbsp;•&nbsp; New Delhi, India
-</p>
+## [Luna](https://github.com/rahul100ni/Luna)
 
----
+A cycle companion for Android. You can start without an account, record just what you know and come back to a calendar that distinguishes recorded dates from estimates.
 
-### ✦ The Philosophy
+Say you mention a headache in chat, add a note while Luna replies and then tap **Undo** in chat. The note should still be there. [See how I test that](https://github.com/rahul100ni/Luna/blob/v1.2.24.2/test/v12241_blockers_regression_test.dart#L317-L375).
 
-> Most software works. Almost none of it makes you feel anything.  
-> I design and engineer interfaces that prioritize atmosphere, physical tactile motion, and bold visual identity over safe, generic templates.
+I use Flutter, Riverpod and SQLite for Luna. When two phones edit the same day, a [merge planner](https://github.com/rahul100ni/Luna/blob/v1.2.24.2/lib/core/services/vault_merge_planner.dart) compares the records field by field.
 
-* **Atmosphere First**: Dark palettes shouldn't be washed-out grays. They should have depth, ambient glows, and visceral mood.
-* **Kinetic Physics**: If an animation stutters or doesn't react with physical spring damping, it's unfinished.
-* **Typography as Architecture**: The typeface and whitespace define the emotional temperature of an entire product before a user even taps a button.
-* **Pure Autonomy**: Offline-first, encrypted locally, zero ad brokers, zero subscription paywalls for human baseline needs.
+[Get Luna for Android](https://github.com/rahul100ni/Luna/releases/latest) · [Browse the source](https://github.com/rahul100ni/Luna/tree/v1.2.24.2)
+
+## Other projects
+
+**[Tether](https://github.com/rahul100ni/Tether)** · Kotlin, Android<br>I adapted an existing app blocker so a physical NFC tag can be part of a focus routine, with scheduled sessions and temporary breaks.
+
+**[Course Tracker](https://github.com/rahul100ni/Course-Tracker)** · React, JavaScript<br>A lecture list with a stopwatch. Open the same course in two tabs and the tabs coordinate which one runs the timer. [Open the tracker](https://algorithms-iota.vercel.app/)
+
+**[EduMate](https://github.com/rahul100ni/Edumate)** · React, TypeScript<br>A study workspace that brings notes, tasks and focus sessions together. Session history stays in the browser so you can look back at how you spent your study time. [Try EduMate](https://edumate-five.vercel.app/)
 
 ---
 
-### ✦ Selected Works
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌙 <a href="https://github.com/rahul100ni/Luna">Luna</a></h3>
-      <p><i>The Science-First Living Cycle Sanctuary</i></p>
-      <p>A cycle companion that transforms its entire visual identity — ambient glows, typography accents, and surfaces — across 5 distinct biological color worlds in real time. Combines day-by-day endocrinological wisdom with clinical AI reasoning, craving-adaptive nutrition sync, and 100% on-device privacy.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📚 <a href="https://github.com/rahul100ni/Edumate">Edumate</a></h3>
-      <p><i>Distraction-Free Study Architecture</i></p>
-      <p>A cognitive workstation designed to remove friction from deep focus. Combines an ambient Pomodoro rhythm engine with intelligent task queues, frictionless note-taking, and visual session analytics.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📱 <a href="https://github.com/rahul100ni/Tether">Tether</a></h3>
-      <p><i>Native Android Systems & Utilities</i></p>
-      <p>Exploring low-level Android capabilities, hardware interactions, and responsive reactive mobile ergonomics.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🌐 <a href="https://github.com/rahul100ni/My-Portfolio">Digital Showroom</a></h3>
-      <p><i>Interactive Visual Showcase</i></p>
-      <p>An interactive digital space experimenting with modern frontend physics, spatial layouts, and visual design essays.</p>
-    </td>
-  </tr>
-</table>
-
----
-
-### ✦ What I Build With
-
-Rather than cataloging every syntax I've touched, I care about **what the tool enables**:
-
-* **Mobile & Tactile Surfaces**: Building pixel-perfect cross-platform and native experiences with fluid custom gestures, 120fps motion curves, and custom canvas rendering.
-* **Visual Systems & Spatial UI**: Crafting custom design languages from scratch — fluid typography scales, adaptive ambient theming, and high-contrast editorial hierarchy.
-* **Intelligent Product Features**: Integrating clinical LLM reasoning into interfaces without annoying chatbots or toxic positivity — only high-signal, contextual action vectors.
-* **Local Data Sovereignty**: Designing client-side local storage engines so users own their intimate data outright.
-
----
-
-<p align="center">
-  <sub>Designed &amp; coded with obsessive care by Rahul Soni.</sub>
-</p>
+[Email me](mailto:khaufnaak.kalakaar@gmail.com) · [All repositories](https://github.com/rahul100ni?tab=repositories)
